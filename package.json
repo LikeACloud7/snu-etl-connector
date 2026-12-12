@@ -1,0 +1,33 @@
+{
+  "name": "snu-etl-connector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "서울대 eTL(Canvas)의 공지·과제 마감·강의자료를 AI 비서에 연결하는 읽기 전용 원격 MCP 커넥터",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LikeACloud7/snu-etl-connector.git"
+  },
+  "homepage": "https://github.com/LikeACloud7/snu-etl-connector#readme",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "tsx --env-file-if-exists=.env.local src/dev.ts",
+    "check": "tsx --env-file-if-exists=.env.local scripts/check.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}
